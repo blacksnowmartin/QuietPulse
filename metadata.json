@@ -1,0 +1,6 @@
+{
+  "name": "QuietPulse",
+  "description": "Privacy-first Android notification manager with custom rules, smart snoozing, and scheduled digests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
